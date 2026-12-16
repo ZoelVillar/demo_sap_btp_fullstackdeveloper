@@ -1,0 +1,27 @@
+# Dependencies and build output
+node_modules/
+gen/
+dist/
+mta_archives/
+*.mtar
+resources/
+
+# Local databases
+*.sqlite
+*.db
+
+# Secrets
+.env
+.env.local
+.cdsrc-private.json
+default-env.json
+
+# Claude Code personal settings
+.claude/settings.local.json
+CLAUDE.local.md
+
+# Tooling
+coverage/
+*.log
+.DS_Store
+Thumbs.db

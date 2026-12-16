@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "cds-mcp": {
+      "type": "stdio",
+      "command": "cmd",
+      "args": ["/c", "npx", "-y", "@cap-js/mcp-server"]
+    },
+    "ui5-mcp": {
+      "type": "stdio",
+      "command": "cmd",
+      "args": ["/c", "npx", "-y", "@ui5/mcp-server"]
+    },
+    "fiori-mcp": {
+      "type": "stdio",
+      "command": "cmd",
+      "args": ["/c", "npx", "--yes", "@sap-ux/fiori-mcp-server@latest", "fiori-mcp"]
+    }
+  }
+}
