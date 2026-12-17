@@ -17,3 +17,4 @@ Una ADR aceptada no se contradice sin una ADR nueva que la reemplace. Para crear
 | [0009](0009-dms-con-adjuntos-locales.md) | DMS simulado con adjuntos locales | Aceptada |
 | [0010](0010-desarrollo-asistido-por-agentes.md) | Desarrollo spec-driven con agentes de IA y aprobación por etapa | Aceptada |
 | [0011](0011-entidad-parameters-para-parametros-configurables.md) | Entidad Parameters para parámetros configurables | Aceptada |
+| [0012](0012-puertos-como-servicios-cap-sobre-clases-puras.md) | Puertos resueltos como servicios CAP finos sobre clases puras | Propuesta |

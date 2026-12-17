@@ -116,6 +116,8 @@ docs/                    spec/, decisions/, plans/, progress/
   fuera del alcance de este linter), con reglas de `typescript-eslint` para `.ts` y Prettier desactivando
   las reglas de estilo en conflicto.
 - `npm run typecheck`: `tsc --noEmit` contra `srv/**/*.ts` y `test/**/*.ts` (modo `strict`).
+- `npm run format` / `npm run format:check`: Prettier sobre `srv/**/*.ts`, `test/**/*.ts` y `*.{js,mjs,json}` (acotado a propósito:
+  no toca `docs/spec/` ni los `.md`, hooks y agentes de etapas previas).
 - `npm run build`: **pendiente, etapa 7** (generación del MTA con `mbt build`). Hoy solo imprime un recordatorio.
 
 Nota técnica: los handlers `.ts` se escriben con `import`/`export` (clases que extienden `cds.ApplicationService`,
