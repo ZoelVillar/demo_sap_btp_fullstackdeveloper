@@ -12,8 +12,10 @@
     "watch": "cds watch",
     "test": "jest",
     "lint": "eslint .",
-    "typecheck": "tsc --noEmit",
-    "build": "echo \"TODO(stage-7): build the MTA archive with 'mbt build' (see docs/plans/etapa-0.md)\""
+    "typecheck": "npm run types && tsc --noEmit",
+    "build": "echo \"TODO(stage-7): build the MTA archive with 'mbt build' (see docs/plans/etapa-0.md)\"",
+    "pretest": "npm run types",
+    "types": "cds-typer \"*\" --outputDirectory @cds-models"
   },
   "dependencies": {
     "@cap-js/sqlite": "^3.1.3",
@@ -41,16 +43,56 @@
       "[development]": {
         "db": {
           "kind": "sqlite",
-          "credentials": { "url": "db.sqlite" }
+          "credentials": {
+            "url": "db.sqlite"
+          },
+          "data": [
+            "test/data"
+          ]
+        },
+        "auth": {
+          "kind": "mocked",
+          "users": {
+            "clerk": {
+              "roles": [
+                "InvoiceClerk"
+              ]
+            },
+            "approver": {
+              "roles": [
+                "InvoiceApprover"
+              ]
+            },
+            "approver2": {
+              "roles": [
+                "InvoiceApprover"
+              ]
+            },
+            "senior": {
+              "roles": [
+                "InvoiceSeniorApprover"
+              ]
+            },
+            "admin": {
+              "roles": [
+                "InvoiceAdmin"
+              ]
+            }
+          }
         }
       },
       "[test]": {
         "db": {
           "kind": "sqlite",
-          "credentials": { "url": ":memory:" }
+          "credentials": {
+            "url": ":memory:"
+          }
         }
       },
       "[production]": {}
     }
+  },
+  "imports": {
+    "#cds-models/*": "./@cds-models/*/index.js"
   }
 }

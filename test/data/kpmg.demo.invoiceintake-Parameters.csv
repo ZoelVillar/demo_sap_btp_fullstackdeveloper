@@ -1,0 +1,2 @@
+name,value,description
+confidenceThreshold,0.8,Minimum extraction confidence per field before manual review is required
