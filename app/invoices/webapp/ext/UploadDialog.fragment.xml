@@ -1,0 +1,42 @@
+<core:FragmentDefinition
+	xmlns="sap.m"
+	xmlns:u="sap.ui.unified"
+	xmlns:core="sap.ui.core">
+	<Dialog
+		id="uploadDialog"
+		contentWidth="32rem"
+		resizable="false"
+		draggable="false"
+		afterClose=".onAfterClose">
+		<VBox class="sapUiSmallMargin">
+			<Text id="uploadHint" class="sapUiSmallMarginBottom" />
+			<u:FileUploader
+				id="fileUploader"
+				width="100%"
+				name="file"
+				fileType="pdf,png,jpg,jpeg"
+				mimeType="application/pdf,image/png,image/jpeg"
+				placeholder="{i18n>uploadPlaceholder}"
+				tooltip="{i18n>uploadTooltip}"
+				buttonText="{i18n>uploadBrowse}"
+				change=".onFileChange"
+				typeMissmatch=".onTypeMismatch"
+				fileSizeExceed=".onFileSizeExceed"
+				fileEmpty=".onFileEmpty" />
+		</VBox>
+		<beginButton>
+			<Button
+				id="uploadButton"
+				text="{i18n>upload}"
+				type="Emphasized"
+				enabled="false"
+				press=".onUpload" />
+		</beginButton>
+		<endButton>
+			<Button
+				id="cancelButton"
+				text="{i18n>cancel}"
+				press=".onCancel" />
+		</endButton>
+	</Dialog>
+</core:FragmentDefinition>

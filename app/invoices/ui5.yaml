@@ -1,0 +1,13 @@
+specVersion: "4.0"
+metadata:
+  name: kpmgdemo.invoices
+type: application
+framework:
+  name: SAPUI5
+  version: "1.148.15"
+  libraries:
+    - name: sap.fe.templates
+    - name: sap.m
+    - name: sap.ui.core
+    - name: sap.ui.unified
+    - name: themelib_sap_horizon

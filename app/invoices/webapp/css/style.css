@@ -1,0 +1,8 @@
+/* Standalone start page only: gives the Fiori Elements app the full viewport height.
+   Inside a launchpad (Work Zone) the shell provides the height, so this file has no effect there. */
+html,
+.appContainer,
+body {
+	height: 100%;
+	margin: 0;
+}
