@@ -1,6 +1,6 @@
 # Decisiones de arquitectura (ADRs)
 
-Registro de decisiones de arquitectura del proyecto. Las ADRs 0001 a 0009 vienen de la sección 10 de la spec; la 0010 documenta la metodología de desarrollo (sección 11).
+Registro de decisiones de arquitectura del proyecto. Las ADRs 0001 a 0009 vienen de la sección 10 de la spec; la 0010 documenta la metodología de desarrollo (sección 11). Desde la 0011 las ADRs nacen de decisiones durante el desarrollo.
 
 Una ADR aceptada no se contradice sin una ADR nueva que la reemplace. Para crear una: `/adr <título>`.
 
@@ -16,3 +16,4 @@ Una ADR aceptada no se contradice sin una ADR nueva que la reemplace. Para crear
 | [0008](0008-s4hana-via-sandbox-api-hub.md) | S/4HANA vía el sandbox del SAP Business Accelerator Hub | Aceptada |
 | [0009](0009-dms-con-adjuntos-locales.md) | DMS simulado con adjuntos locales | Aceptada |
 | [0010](0010-desarrollo-asistido-por-agentes.md) | Desarrollo spec-driven con agentes de IA y aprobación por etapa | Aceptada |
+| [0011](0011-entidad-parameters-para-parametros-configurables.md) | Entidad Parameters para parámetros configurables | Aceptada |

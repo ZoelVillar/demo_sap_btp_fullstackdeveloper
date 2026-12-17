@@ -26,7 +26,6 @@ inicializar el proyecto CAP con TypeScript, ESLint, Prettier, Jest, los scripts 
 ## Pendientes abiertos
 
 - Cada `.cds` nuevo en `srv/services/` se referencia desde `srv/service.cds`.
-- Etapa 1: S1 (entidad `Parameters`, no definida en la spec 6.1) pendiente de validación de Zoel.
 - Etapa 1: `cds-mcp` `search_docs` caído; sintaxis verificada por ejecución y lectura de `node_modules/@sap/cds`, no contra capire (`@assert.unique`, `@assert.range`, mocked users, `imports`, `db.data`).
 - Etapa 7: confirmar que `cds build` para HDI respeta `db.data` (datos de prueba en `test/data`, fuera de producción) y que production exige binding XSUAA/IAS (plan, R3 y R4).
 - Etapa 4/5: `confidence` y `manuallyCorrected` son editables por el clerk; restringir cuando haya lógica.
