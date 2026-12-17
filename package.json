@@ -15,6 +15,8 @@
     "typecheck": "npm run types && tsc --noEmit",
     "build": "echo \"TODO(stage-7): build the MTA archive with 'mbt build' (see docs/plans/etapa-0.md)\"",
     "pretest": "npm run types",
+    "format": "prettier --write \"srv/**/*.ts\" \"test/**/*.ts\" \"*.{js,mjs,json}\"",
+    "format:check": "prettier --check \"srv/**/*.ts\" \"test/**/*.ts\" \"*.{js,mjs,json}\"",
     "types": "cds-typer \"*\" --outputDirectory @cds-models"
   },
   "dependencies": {
@@ -40,6 +42,9 @@
   },
   "cds": {
     "requires": {
+      "ApprovalPolicy": {
+        "impl": "./srv/services/approval-policy.service"
+      },
       "[development]": {
         "db": {
           "kind": "sqlite",
@@ -87,6 +92,18 @@
           "credentials": {
             "url": ":memory:"
           }
+        },
+        "DocumentExtraction": {
+          "impl": "./srv/adapters/extraction/fixed-response-extraction.service"
+        },
+        "SupplierDirectory": {
+          "impl": "./srv/adapters/suppliers/in-memory-supplier-directory.service"
+        },
+        "ApprovalWorkflow": {
+          "impl": "./srv/adapters/workflow/in-memory-approval-workflow.service"
+        },
+        "LlmProvider": {
+          "impl": "./srv/adapters/llm/fixed-llm-provider.service"
         }
       },
       "[production]": {}
