@@ -15,7 +15,7 @@ van a revisión manual (RF-03).
 
 Se agrega la entidad `Parameters` (clave `name`, `value`, `description`, con el aspecto `managed`), expuesta para
 mantenimiento por `AdminService`. Guarda parámetros configurables como pares clave-valor. El primero es
-`confidenceThreshold` (valor inicial 0.8). Zoel validó este supuesto al aprobar la etapa 1.
+`confidenceThreshold` (valor inicial 0.8). Zoel validó este supuesto (S1) en la aprobación de la etapa 1.
 
 ## Alternativas evaluadas
 
