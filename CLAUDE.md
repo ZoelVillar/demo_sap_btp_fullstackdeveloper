@@ -29,7 +29,8 @@ las valida (reglas de Argentina + proveedor en S/4HANA) y las deriva a aprobaci�
 
 1. Se trabaja **una etapa por vez** del plan (spec, sección 12). Comando: `/etapa <N>`.
 2. Cada etapa: plan escrito en `docs/plans/etapa-<N>.md` → desarrollo por especialistas →
-   QA → review → correcciones → reporte a Zoel.
+   QA → review → correcciones → reporte a Zoel. Máximo **1 ciclo** de corrección de QA y **1 ciclo** de review:
+   si después de ese ciclo siguen quedando hallazgos, no se itera; se listan en el reporte final para que Zoel decida.
 3. **Aprobación por etapa:** al terminar, el orquestador presenta el reporte y **se detiene**.
 4. Con `/aprobar`, el orquestador hace los checks finales, cierra la etapa en `PROGRESS.md` y **propone** el mensaje
    de commit (Conventional Commits). **Zoel revisa, commitea y hace push manualmente.** Ningún agente toca git

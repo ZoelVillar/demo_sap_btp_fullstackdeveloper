@@ -39,12 +39,14 @@ delegando en los especialistas, y terminar con un reporte para Zoel. **No ejecut
 
 - Delegá a `qa-tester` con la lista de comportamientos nuevos y criterios a cubrir.
 - Si reporta fallas de código productivo, devolvé la corrección al especialista y volvé a pasar por QA.
-- Máximo **2 ciclos** de corrección. Si después de 2 ciclos sigue fallando, detenete y reportá a Zoel.
+- Máximo **1 ciclo** de corrección de QA. Si después de ese ciclo siguen quedando fallas o hallazgos, no iteres:
+  listalos en el reporte final para que Zoel decida.
 
 ## 4. Revisar (review)
 
 - Delegá a `code-reviewer`.
-- Hallazgos **bloqueantes**: se corrigen (especialista) y se vuelve a revisar. Máximo 2 ciclos.
+- Hallazgos **bloqueantes**: se corrigen (especialista) y se vuelve a revisar. Máximo **1 ciclo** de review. Si después
+  de ese ciclo siguen quedando hallazgos, no iteres: listalos en el reporte final para que Zoel decida.
 - Hallazgos importantes: corregilos si son baratos; si no, quedan como pendiente documentado.
 - Menores: quedan en el reporte.
 
