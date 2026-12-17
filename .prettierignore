@@ -1,0 +1,7 @@
+node_modules
+gen
+dist
+@cds-models
+db/data
+*.sqlite
+package-lock.json

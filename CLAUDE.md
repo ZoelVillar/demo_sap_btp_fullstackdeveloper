@@ -106,5 +106,17 @@ docs/                    spec/, decisions/, plans/, progress/
 
 ## Comandos
 
-Se definen en la etapa 0 y se documentan acá. Mínimo esperado:
-`npm run watch` (dev), `npm test`, `npm run lint`, `npm run typecheck`, `npm run build` (MTA, etapa 7).
+- `npm run watch`: levanta el servidor CAP en modo desarrollo (`cds watch`, con reload) en
+  `http://localhost:4004`. Profile `development`: SQLite en archivo (`db.sqlite`). Antes del primer
+  `watch`, y después de cambiar el modelo, corré `npx cds deploy` (`cds watch` no despliega solo en
+  archivo, a diferencia de `:memory:`).
+- `npm test`: corre la suite de Jest (`ts-jest`) sobre `test/` (`contract/`, `domain/`, `service/`), con
+  `NODE_ENV=test` → profile `test`: SQLite en memoria (se deploya sola en cada corrida).
+- `npm run lint`: ESLint (flat config, `eslint.config.mjs`) sobre todo el repo salvo `app/**` (apps Fiori,
+  fuera del alcance de este linter), con reglas de `typescript-eslint` para `.ts` y Prettier desactivando
+  las reglas de estilo en conflicto.
+- `npm run typecheck`: `tsc --noEmit` contra `srv/**/*.ts` y `test/**/*.ts` (modo `strict`).
+- `npm run build`: **pendiente, etapa 7** (generación del MTA con `mbt build`). Hoy solo imprime un recordatorio.
+
+Nota técnica: los handlers `.ts` se escriben con `import`/`export` (clases que extienden `cds.ApplicationService`,
+tipadas con `@cap-js/cds-types`); `cds watch` los ejecuta vía `tsx` (devDependency del proyecto).

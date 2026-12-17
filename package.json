@@ -1,0 +1,56 @@
+{
+  "name": "kpmg-demo-invoice-intake",
+  "version": "0.1.0",
+  "description": "Demo: recepcion inteligente de facturas de proveedores (CAP + Fiori Elements).",
+  "private": true,
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "watch": "cds watch",
+    "test": "jest",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "build": "echo \"TODO(stage-7): build the MTA archive with 'mbt build' (see docs/plans/etapa-0.md)\""
+  },
+  "dependencies": {
+    "@cap-js/sqlite": "^3.1.3",
+    "@sap/cds": "^10.2.2"
+  },
+  "devDependencies": {
+    "@cap-js/cds-test": "^1.0.2",
+    "@cap-js/cds-typer": "^0.41.1",
+    "@cap-js/cds-types": "^0.20.0",
+    "@eslint/js": "^10.0.1",
+    "@sap/cds-dk": "^10.2.1",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^22.20.8",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "jest": "^30.5.2",
+    "prettier": "^3.10.3",
+    "ts-jest": "^29.4.15",
+    "tsx": "^4.23.16",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.76.0"
+  },
+  "cds": {
+    "requires": {
+      "[development]": {
+        "db": {
+          "kind": "sqlite",
+          "credentials": { "url": "db.sqlite" }
+        }
+      },
+      "[test]": {
+        "db": {
+          "kind": "sqlite",
+          "credentials": { "url": ":memory:" }
+        }
+      },
+      "[production]": {}
+    }
+  }
+}
